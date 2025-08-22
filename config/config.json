@@ -1,0 +1,26 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "Cas80876019.",
+    "database": "inventory_db",
+    "host": "localhost",
+    "dialect": "postgres",
+    "port": 5432
+  },
+  "test": {
+    "username": "postgres",
+    "password": "Cas80876019.",
+    "database": "inventory_db",
+    "host": "localhost",
+    "dialect": "postgres",
+    "port": 5432
+  },
+  "production": {
+    "username": "postgres",
+    "password": "Cas80876019.",
+    "database": "nombre_base_datos_prod",
+    "host": "localhost",
+    "dialect": "postgres",
+    "port": 5432
+  }
+}
